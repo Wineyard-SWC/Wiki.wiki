@@ -2,8 +2,6 @@
 
 Ofrecemos:
 
-# 🛠 Nuestros Servicios
-
 ## 🚀 Desarrollo Web
 Nos apasiona crear experiencias digitales que sean modernas, escalables y enfocadas en la experiencia del usuario. Nos especializamos en:
 - **Aplicaciones web** de alto rendimiento, utilizando frameworks actuales (React.js, Next.js, etc.).
