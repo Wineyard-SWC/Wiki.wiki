@@ -2,8 +2,9 @@
 
 Ofrecemos:
 
-- Desarrollo Web 🚀
-- Integración con Firebase 🔥
-- Consultoría en IA 🤖
+- 🚀 Desarrollo Web 🚀
+- 🕶️ Realidad Virtual (VR)  
+- 📱 Realidad Aumentada (AR)  
+- 🤖 Inteligencia Artificial (IA)  
 
-[⬅ Volver al Índice](./README.md)
+[⬅ Volver al Índice](./Home)
