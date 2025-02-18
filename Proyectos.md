@@ -30,7 +30,7 @@ Su principal distintivo es la integración de **realidades mixtas** e **IoT**, c
 
 ## Enlace al repositorio
 Encuentra el repositorio oficial de RAICES – Frida Product Planner en:  
-[NombreDelRepositorio/RAICES](https://github.com/NombreDelRepositorio/RAICES)  
+[NombreDelRepositorio/RAICES](https://github.com/Wineyard-SWC/RAICES)  
 *(Reemplaza con la URL real de tu repositorio.)*
 
 ---
