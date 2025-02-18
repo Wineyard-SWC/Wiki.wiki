@@ -1,6 +1,6 @@
 # RAICES – Frida Product Planner
 
-## Descripción breve
+## Descripción
 **Frida Product Planner** es un asistente impulsado por inteligencia artificial que lleva la planeación de proyectos a otro nivel. Al proporcionar una descripción detallada, Frida genera épicas y **historias de usuario** personalizadas, además de sugerir casos de prueba e integraciones para un flujo de trabajo **ágil** y **dinámico**.  
 Su principal distintivo es la integración de **realidades mixtas** e **IoT**, creando un entorno inmersivo para la gestión de épicas y la colaboración en equipo.
 
