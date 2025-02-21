@@ -8,4 +8,4 @@
 - 🎩 [Abdiel Fritsche Barajas](https://github.com/AbdielFritsche) | **Back-end Developer** 
  
 
-[⬅ Volver al Índice](./Home)
+[⬅ Volver al Índice](./Inicio)
