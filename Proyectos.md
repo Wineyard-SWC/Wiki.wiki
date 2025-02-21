@@ -46,4 +46,4 @@ Encuentra el repositorio oficial de RAICES – Frida Product Planner en:
 
   
 
-[⬅ Volver al Índice](./Home)
+[⬅ Volver al Índice](./Inicio)
