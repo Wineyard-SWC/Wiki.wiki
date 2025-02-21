@@ -12,3 +12,4 @@ En esta sección encontrarás un registro detallado de los cambios, mejoras y ac
 #### Correcciones de Errores
 - Correcciones de Bugs.
 
+[⬅ Volver al Índice](./Inicio)
