@@ -24,4 +24,4 @@ La **IA** es el pilar tecnológico que impulsa la innovación. Nos enfocamos en 
 
 ---
 
-[⬅ Volver al Índice](./Inicio)
+[⬅ Volver al Índice](./Home)
