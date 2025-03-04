@@ -1,7 +1,15 @@
-1. Que la vista de la página terminada esté en español e inglés
+-[ ] Que la página terminada tenga vista tanto en español como en inglés.
 
-2. Que todas las historias de usuario cumplan con sus criterios de aceptación
+-[ ] Que todas las historias de usuario cumplan con sus criterios de aceptación.
 
-3. Que la página no tenga errores de ortografía
+-[ ] Que la ortografía de la página no tenga errores.
 
-4. Que transmita la identidad de Wineyard mediante la paleta de colores y logotipos
+-[ ] Que la identidad de Wineyard sea correctamente transmitida mediante la paleta de colores.
+
+-[ ] Que no hayan bugs o errores críticos.
+
+-[ ] Que todos los códigos del proyecto estén comentados.
+
+-[ ] Que toda la documentación respecto al proyecto esté actualizada
+
+-[ ] Que pase todas las pruebas especificadas en la documentación.
