@@ -1,3 +1,7 @@
+# Conócenos
+
+#### Somos una consultoría de soluciones de software fundada en febrero de 2025.
+
 # 📖 Documentación
 
 ## 📚 Índice  
