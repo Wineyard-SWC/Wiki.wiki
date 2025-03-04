@@ -1,4 +1,4 @@
-# 🧑‍🧑‍🧒‍🧒 Conócenos
+# 💻 Conócenos
 
 Somos una consultoría enfocada en desarrollo de soluciones de software fundada en febrero de 2025. Actualmente consistimos de 6 desarrolladores trabajando en nuestro proyecto más reciente R. A. Í. C. E. S.
 
