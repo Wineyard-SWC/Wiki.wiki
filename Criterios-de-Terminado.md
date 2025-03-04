@@ -1,4 +1,4 @@
--[ ] Que la página terminada tenga vista tanto en español como en inglés.
+- [ ] Que la página terminada tenga vista tanto en español como en inglés.
 
 -[ ] Que todas las historias de usuario cumplan con sus criterios de aceptación.
 
